@@ -1,7 +1,9 @@
 
 print("Hello, hariom rajput ")
 print("Hello, hariom rajput ")
-print("Hello, hariom rajput ")
+
+print("Jay ram ji ke")
+
 
 
 # que.1 : print hello 10 times in py with both loops. 
